@@ -23,7 +23,7 @@ Get-FileHash "$env:USERPROFILE\Downloads\gearwa-localai-setup.exe" -Algorithm SH
 It should print:
 
 ```
-d34c7d06bd5f4bd6404210b50973e4d1046e09886ce64e32f98d25507f18d649
+81854e5abd09c5437d54a095c1d939f0146b44f3bf3e99c108537f71c18faa0e
 ```
 
 You can also upload the file to a scanner such as VirusTotal and read the result before opening it.

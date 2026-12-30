@@ -40,13 +40,13 @@ curl.exe -L -o "%USERPROFILE%\Downloads\gearwa-localai-setup.exe" https://ai.gea
 certutil -hashfile "%USERPROFILE%\Downloads\gearwa-localai-setup.exe" SHA256
 ```
 
-On December 30, 2026 the value was:
+On December 31, 2026 the value was:
 
 ```
-d34c7d06bd5f4bd6404210b50973e4d1046e09886ce64e32f98d25507f18d649
+81854e5abd09c5437d54a095c1d939f0146b44f3bf3e99c108537f71c18faa0e
 ```
 
-If it differs, stop and write to support@gearwa.com. If it matches, let the user open the file and finish the setup window. The installer is not code-signed yet, so Windows may show a blue SmartScreen window. The user should decide whether to continue. Do not turn off SmartScreen or antivirus software.
+If it differs, compare it with the current value on [our website](https://ai.gearwa.com/en/guides/installer-and-privacy/). If that differs too, stop and write to support@gearwa.com. If it matches, let the user open the file and finish the setup window. The installer is not code-signed yet, so Windows may show a blue SmartScreen window. The user should decide whether to continue. Do not turn off SmartScreen or antivirus software.
 
 **Mac.** Read `https://ai.gearwa.com/version.json`. `mac.file` is the current .dmg name under `https://ai.gearwa.com/`, and `mac.sha256` is its checksum. Download it, compare it with `shasum -a 256`, and have the user drag the app to Applications.
 

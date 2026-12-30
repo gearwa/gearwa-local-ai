@@ -23,7 +23,7 @@ Get-FileHash "$env:USERPROFILE\Downloads\gearwa-localai-setup.exe" -Algorithm SH
 이 값이 나와야 합니다.
 
 ```
-d34c7d06bd5f4bd6404210b50973e4d1046e09886ce64e32f98d25507f18d649
+81854e5abd09c5437d54a095c1d939f0146b44f3bf3e99c108537f71c18faa0e
 ```
 
 열기 전에 VirusTotal 같은 검사 사이트에 파일을 올려 볼 수도 있습니다.
