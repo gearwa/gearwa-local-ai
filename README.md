@@ -1,0 +1,68 @@
+# Gearwa Local AI
+
+A free desktop app for Windows and Mac that makes AI video, images, music and voice on your own graphics card. No subscription and no charge per video. It also works from Claude Code, Codex and other MCP clients.
+
+**[Download for Windows or Mac](https://ai.gearwa.com/en/)** · [한국어](README.ko.md)
+
+![A red panda eating an apple, a frame from a video made with Gearwa Local AI](https://ai.gearwa.com/assets/landing/clips/red-panda-apple.jpg)
+
+This repository holds the setup guides and measurements. The app itself is free and closed source.
+
+## Will it run on my PC?
+
+| | Needs |
+| --- | --- |
+| Windows | NVIDIA with 6GB+ VRAM and driver 580+, AMD RX 5000 series or newer, or Intel Arc |
+| Mac | Apple silicon, 16GB+ memory, macOS 14+ |
+| RAM | 16GB; 32GB for LTX-2.3, Wan 14B and MiniMax H3 |
+| Disk | About 25GB for a first video model on Windows |
+
+Without a graphics card you can still make images and music, but not video.
+
+## How long does a video take?
+
+Five-second clips, measured on our own PCs:
+
+| Model | Graphics card | Size | Time |
+| --- | --- | --- | --- |
+| Wan 2.2 5B | RTX 5090 | 832×480 | 38 s |
+| Wan 2.2 5B | RTX 3090 | 832×480 | 68 s |
+| Wan 2.2 5B | RTX 5060 8GB | 832×480 | 3 min 30 s |
+| LTX-2.3, with sound | RTX 5060 8GB | 832×448 | 1 min 54 s |
+
+[All cards and models](docs/speed-by-graphics-card.md)
+
+## Use it from an AI agent
+
+The app includes an MCP server named `gearwa-localai`.
+
+1. Install the app and open it once.
+2. Go to **Settings → Connect an AI agent** and press **Connect** next to your agent.
+3. Restart the agent and ask: "Make a five-second video of a red panda eating an apple."
+
+It sets up Claude Code, the Claude desktop app, Codex, VS Code (Copilot), Cline, Zed, Goose, LM Studio and others. [Full list and tools](docs/connect-an-ai-agent.md)
+
+## Guides
+
+- [Install with an AI agent](docs/install-with-an-ai-agent.md): steps an assistant can follow with the user's approval
+- [Connect Claude Code, Codex and other agents](docs/connect-an-ai-agent.md)
+- [Speed by graphics card](docs/speed-by-graphics-card.md)
+- [AI video on 6GB and 8GB cards](docs/6gb-and-8gb-cards.md)
+- [Free local AI video apps compared](docs/compare-free-apps.md)
+
+## Models and licenses
+
+| Model | Makes | License | Commercial use |
+| --- | --- | --- | --- |
+| Wan 2.2, Wan 2.1 | Video | Apache 2.0 | Yes |
+| LTX-2.3 | Video with sound | LTX-2 Community | Free under $10 million annual revenue |
+| MiniMax H3 | Video with sound and dialogue | MiniMax H3 Community | Permit needed in the US, UK, EU and Korea |
+| Z-Image-Turbo, FLUX.2 klein 4B, Qwen-Image | Images | Apache 2.0 | Yes |
+
+## Good to know
+
+- The Windows installer is not code-signed yet, so Windows may show a SmartScreen window. [How to check the file](docs/install-with-an-ai-agent.md#3-install)
+- This is a different product from [LocalAI](https://localai.io), the open-source API server.
+- Closed models such as Veo and Kling do not run locally.
+
+Questions: support@gearwa.com · [Terms](https://ai.gearwa.com/legal/en/local-terms.html) · [Privacy](https://ai.gearwa.com/legal/en/local-privacy.html)
