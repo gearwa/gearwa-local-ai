@@ -4,7 +4,7 @@ A free desktop app for Windows and Mac that makes AI video, images, music and vo
 
 **[Download for Windows or Mac](https://ai.gearwa.com/en/)** · [한국어](README.ko.md)
 
-![A red panda eating an apple, a frame from a video made with Gearwa Local AI](https://ai.gearwa.com/assets/landing/clips/red-panda-apple.jpg)
+![A red panda eating an apple, a frame from a video made with Gearwa Local AI](docs/red-panda-apple.jpg)
 
 This repository holds the setup guides and measurements. The app itself is free and closed source.
 
