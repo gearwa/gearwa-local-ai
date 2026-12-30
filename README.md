@@ -14,7 +14,7 @@ This repository holds the setup guides and measurements. The app itself is free 
 | --- | --- |
 | Windows | NVIDIA with driver 580+ (6GB+ VRAM for video, 4GB for images and music), AMD RX 5000 series or newer, or Intel Arc |
 | Mac | Apple silicon, 16GB+ memory, macOS 14+ |
-| RAM | 16GB; 32GB for LTX-2.3, Wan 14B and MiniMax H3 |
+| RAM | 16GB; 32GB for LTX-2.5, LTX-2.3, Wan 14B and MiniMax H3 |
 | Disk | About 25GB for a first video model on Windows |
 
 Without a graphics card you can still make images and music, but not video.
@@ -25,6 +25,8 @@ Five-second clips, measured on our own PCs:
 
 | Model | Graphics card | Size | Time |
 | --- | --- | --- | --- |
+| LTX-2.5, with sound | RTX 5090 | 1280×704 | 37 s |
+| LTX-2.5, with sound | RTX 3090 | 1280×704 | 45 s |
 | Wan 2.2 5B | RTX 5090 | 832×480 | 38 s |
 | Wan 2.2 5B | RTX 3090 | 832×480 | 68 s |
 | Wan 2.2 5B | RTX 5060 8GB | 832×480 | 3 min 30 s |
@@ -58,6 +60,7 @@ It sets up Claude Code, the Claude desktop app, Codex, VS Code (Copilot), Cline,
 - [Install with an AI agent](docs/install-with-an-ai-agent.md): steps an assistant can follow with the user's approval
 - [Connect Claude Code, Codex and other agents](docs/connect-an-ai-agent.md)
 - [Speed by graphics card](docs/speed-by-graphics-card.md)
+- [LTX-2.5 on a 24GB or 32GB card](docs/ltx-2-5-local.md): times, requirements and license
 - [AI video on 6GB and 8GB cards](docs/6gb-and-8gb-cards.md)
 - [Free local AI video apps compared](docs/compare-free-apps.md)
 - [AI video model licenses by country](docs/video-model-licenses-by-country.md): US, UK, EU and South Korea
@@ -70,6 +73,7 @@ It sets up Claude Code, the Claude desktop app, Codex, VS Code (Copilot), Cline,
 | Model | Makes | License | Commercial use |
 | --- | --- | --- | --- |
 | Wan 2.2, Wan 2.1 | Video | Apache 2.0 | Yes |
+| LTX-2.5 | Video with sound | LTX-2.x Community | Free under $10 million annual revenue |
 | LTX-2.3 | Video with sound | LTX-2 Community | Free under $10 million annual revenue |
 | MiniMax H3 | Video with sound and dialogue | MiniMax H3 Community | See the note below |
 | Z-Image-Turbo, FLUX.2 klein 4B, Qwen-Image | Images | Apache 2.0 | Yes |

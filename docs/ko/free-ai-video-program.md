@@ -10,7 +10,7 @@
 
 | 프로그램 | 맞는 사람 | Windows 그래픽카드 | 맥 | 한국어 |
 | --- | --- | --- | --- | --- |
-| [Gearwa Local AI](https://ai.gearwa.com/) | 6~12GB 카드로 바로 시작할 사람, 클로드 코드로 만들 사람 | NVIDIA 6GB 이상, AMD RX 5000 이후, 인텔 Arc | 애플 칩, 메모리 16GB 이상 | 화면·프롬프트 모두 |
+| [Gearwa Local AI](https://ai.gearwa.com/) | 6GB부터 32GB 카드까지, 영상·그림·음악을 한 앱에서 만들 사람, 클로드 코드로 만들 사람 | NVIDIA 6GB 이상, AMD RX 5000 이후, 인텔 Arc | 애플 칩, 메모리 16GB 이상 | 화면·프롬프트 모두 |
 | [FreeVideo](https://github.com/FlashML-org/FreeVideo) | MiniMax H3로 소리 있는 영상을 만들고 편집할 사람 | NVIDIA RTX 30 이후, 8GB 이상 | 애플 칩 | 확인 못 함 |
 | [FramePack](https://github.com/lllyasviel/FramePack) | 사진 한 장으로 긴 영상을 만들 사람 | NVIDIA RTX 30 이후, 6GB 이상 | 안 됨 | 없음 |
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | 노드를 이어 작업 과정을 직접 짤 사람 | NVIDIA, AMD, 인텔 Arc. 메모리는 모델마다 다름 | 애플 칩 | 화면 |
@@ -27,6 +27,7 @@ FreeVideo가 쓰는 MiniMax H3는 한국에서 쓰려면 MiniMax의 허가가 �
 
 - **RTX 2060을 비롯한 6GB·8GB 카드:** Gearwa Local AI로 시작하세요. 내 PC에서 되는 모델과 예상 시간을 만들기 전에 보여 줍니다.
 - **MiniMax의 허가를 받았고 RTX 30 이후 카드:** H3에 맞춰 만든 FreeVideo도 좋습니다.
+- **RTX 3090·4090·5090:** 소리가 있는 720p 영상을 만드는 LTX-2.5가 잘 맞습니다. Gearwa Local AI, LTX Desktop, ComfyUI에서 모두 쓸 수 있고, 저희 RTX 5090에서는 5초 영상이 37초 걸렸습니다. [LTX-2.5 안내](ltx-2-5-local.md)를 보세요.
 - **24GB 카드로 편집까지:** LTX Desktop이 맞습니다.
 - **작업 과정을 직접 설계:** ComfyUI가 가장 자유롭습니다.
 - **그래픽카드가 없음:** 영상은 유료 온라인 서비스가 낫습니다. 그림과 음악은 Gearwa Local AI로도 만들 수 있습니다.
@@ -39,7 +40,7 @@ FreeVideo가 쓰는 MiniMax H3는 한국에서 쓰려면 MiniMax의 허가가 �
 
 ### 만든 영상을 상업적으로 써도 되나요?
 
-모델마다 다릅니다. Wan 2.2와 Wan 2.1은 Apache 2.0이라 상업적으로 쓸 수 있습니다. LTX-2.3은 연 매출 1,000만 달러 미만이면 무료입니다. MiniMax H3를 한국에서 쓰려면 MiniMax의 허가를 받아야 합니다.
+모델마다 다릅니다. Wan 2.2와 Wan 2.1은 Apache 2.0이라 상업적으로 쓸 수 있습니다. LTX-2.5와 LTX-2.3은 연 매출 1,000만 달러 미만이면 무료입니다. MiniMax H3를 한국에서 쓰려면 MiniMax의 허가를 받아야 합니다.
 
 ### 5초 영상에 얼마나 걸리나요?
 

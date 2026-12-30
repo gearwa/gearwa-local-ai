@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-30
 
-An RTX 5060 with 8GB makes a five-second 480p clip in 3.5 minutes with Wan 2.2 5B, and in just under two minutes with LTX-2.3. An RTX 5090 needs 38 seconds for the same Wan clip.
+An RTX 5060 with 8GB makes a five-second 480p clip in 3.5 minutes with Wan 2.2 5B, and in just under two minutes with LTX-2.3. An RTX 5090 needs 38 seconds for the same Wan clip, and 37 s for a 720p clip with sound using LTX-2.5.
 
 We timed these on our own test PCs with Gearwa Local AI. Each figure is the median of the runs we made, and the last column says how many. Most rows are one to five runs, so treat them as a guide to what to expect.
 
@@ -36,6 +36,17 @@ We timed these on our own test PCs with Gearwa Local AI. Each figure is the medi
 - The **LTX-2.3 light version** is built for cards with less memory.
 - MiniMax H3 needs a permit from MiniMax in the US, UK, EU and Korea. Wan and LTX do not.
 
+### LTX-2.5, with sound
+
+| Clip | RTX 3090 (24GB) | RTX 5090 (32GB) |
+| --- | --- | --- |
+| 832×448, 5 seconds | 25 s | 28 s |
+| 832×448, 10 seconds | 44 s | 35 s |
+| 1280×704, 5 seconds | 45 s | 37 s |
+| 1280×704, 10 seconds | 1 min 31 s | 59 s |
+
+Median of 69 runs, 27 on the RTX 3090 and 42 on the RTX 5090. Requirements and license are in [LTX-2.5 on your own PC](ltx-2-5-local.md).
+
 ## One image
 
 | Model | Graphics card | Size | Time | Runs |
@@ -61,7 +72,7 @@ We timed these on our own test PCs with Gearwa Local AI. Each figure is the medi
 
 **Bigger models take longer on any card.** On an RTX 5090, Wan 2.2 14B took 4 min 18 s and the 5B version 38 seconds.
 
-**System memory counts too.** LTX-2.3, MiniMax H3 and the 14B Wan models need 32GB of RAM.
+**System memory counts too.** LTX-2.5, LTX-2.3, MiniMax H3 and the 14B Wan models need 32GB of RAM.
 
 ## Using these numbers
 
