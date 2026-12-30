@@ -12,7 +12,7 @@ This repository holds the setup guides and measurements. The app itself is free 
 
 | | Needs |
 | --- | --- |
-| Windows | NVIDIA with 6GB+ VRAM and driver 580+, AMD RX 5000 series or newer, or Intel Arc |
+| Windows | NVIDIA with driver 580+ (6GB+ VRAM for video, 4GB for images and music), AMD RX 5000 series or newer, or Intel Arc |
 | Mac | Apple silicon, 16GB+ memory, macOS 14+ |
 | RAM | 16GB; 32GB for LTX-2.3, Wan 14B and MiniMax H3 |
 | Disk | About 25GB for a first video model on Windows |

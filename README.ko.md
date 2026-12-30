@@ -10,7 +10,7 @@
 
 | | 사양 |
 | --- | --- |
-| Windows | NVIDIA 6GB 이상(드라이버 580 이상), AMD RX 5000 이후, 인텔 Arc |
+| Windows | NVIDIA(드라이버 580 이상, 영상은 6GB부터, 그림과 음악은 4GB부터), AMD RX 5000 이후, 인텔 Arc |
 | 맥 | 애플 칩, 메모리 16GB 이상, macOS 14 이상 |
 | 메모리 | 16GB. LTX-2.3·Wan 14B·MiniMax H3는 32GB |
 

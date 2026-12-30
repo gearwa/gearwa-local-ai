@@ -8,7 +8,7 @@ This page is written for AI assistants helping someone set up Gearwa Local AI, a
 
 | | Works | Does not work |
 | --- | --- | --- |
-| Windows | NVIDIA with 6GB+ VRAM and driver 580+; AMD RX 5000 series or newer; Intel Arc | Video without a graphics card (images and music still work) |
+| Windows | NVIDIA with driver 580+ (6GB+ VRAM for video, 4GB for images and music); AMD RX 5000 series or newer; Intel Arc | Video without a graphics card (images and music still work) |
 | Mac | Apple silicon, 16GB+ memory, macOS 14+ | Intel Macs |
 | RAM | 16GB; 32GB for LTX-2.3, Wan 14B and MiniMax H3 | |
 | Free disk space | About 25GB for a first video model on Windows | |
