@@ -1,8 +1,8 @@
-# Install Gearwa Local AI with an AI agent
+# Install Gearwa AI with an AI agent
 
 Last updated: 2026-12-30
 
-This page is written for AI assistants helping someone set up Gearwa Local AI, a free app that makes AI video, images, music and voice on the user's own PC. People can follow it too.
+This page is written for AI assistants helping someone set up Gearwa AI, a free app that makes AI video, images, music and voice on the user's own PC. People can follow it too.
 
 ## 1. Check that it fits
 

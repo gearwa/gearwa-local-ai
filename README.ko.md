@@ -1,4 +1,4 @@
-# Gearwa Local AI (기어와 로컬 AI)
+# Gearwa AI (기어와 AI)
 
 내 그래픽카드로 AI 영상·그림·음악·목소리를 만드는 무료 프로그램입니다. Windows와 맥에서 쓰고 구독료가 없습니다. 클로드 코드나 코덱스에 연결하면 말로 부탁해 만들 수 있습니다.
 
@@ -31,7 +31,7 @@
 - [그래픽 메모리 4GB로 무료 AI 그림 만들기: GTX 1650 실측](docs/ko/4gb-ai-image.md)
 - [구독 없이 내 PC에서 무료로 AI 노래 만들기](docs/ko/free-ai-song.md)
 - [RTX 2060 6GB로 AI 영상 만들기: 되는 모델과 걸리는 시간](docs/ko/rtx-2060-ai-video.md)
-- [Gearwa Local AI 설치해도 안전한가요? 설치 파일 확인과 밖으로 나가는 정보](docs/ko/installer-and-privacy.md)
+- [Gearwa AI 설치해도 안전한가요? 설치 파일 확인과 밖으로 나가는 정보](docs/ko/installer-and-privacy.md)
 
 ## 모델 라이선스
 

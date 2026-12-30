@@ -4,7 +4,7 @@
 
 그래픽 메모리 4GB로도 요즘 AI 그림 모델을 돌릴 수 있습니다. GTX 1650 4GB, 메모리 16GB PC에서 Z-Image-Turbo로 1344×768 그림을 만들었더니 첫 장은 1분 51초, 다음 장은 1분 40초 걸렸습니다. 그래픽 메모리는 가장 많을 때 3.4GB를 썼습니다.
 
-저희가 만든 무료 앱 Gearwa Local AI(기어와 로컬 AI)로 저희 PC에서 잰 값입니다.
+저희가 만든 무료 앱 Gearwa AI(기어와 AI)로 저희 PC에서 잰 값입니다.
 
 ## 그래픽카드별 Z-Image-Turbo 시간
 
@@ -27,7 +27,7 @@ FLUX.2 klein 4B는 처리기(CPU)로 돌리는 판이 있습니다. 코어 i5-13
 
 | 프로그램 | 필요한 사양 | 가격 |
 | --- | --- | --- |
-| [Gearwa Local AI](https://ai.gearwa.com/) | Z-Image-Turbo·FLUX.2 klein 4B는 NVIDIA 4GB, 메모리 16GB. 그래픽카드가 없으면 처리기로 | 무료, 소스 비공개 |
+| [Gearwa AI](https://ai.gearwa.com/) | Z-Image-Turbo·FLUX.2 klein 4B는 NVIDIA 4GB, 메모리 16GB. 그래픽카드가 없으면 처리기로 | 무료, 소스 비공개 |
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | 공식 안내 기준 그래픽 메모리 4GB, 메모리 8GB부터. 노드를 이어서 씀 | 무료, 오픈소스 |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | SD 1.5는 4GB, Z-Image와 SDXL은 8GB | 무료, 오픈소스 |
 | [Fooocus](https://github.com/lllyasviel/Fooocus) | RTX 20·30·40은 4GB, GTX 10 시리즈는 8GB. SDXL만 되고 지금은 오류 수정만 함 | 무료, 오픈소스 |
@@ -46,7 +46,7 @@ Apache 2.0 모델로 만든 그림은 상업용으로 써도 됩니다.
 
 ## 첫 그림 만들기
 
-1. [Gearwa Local AI](https://ai.gearwa.com/)를 설치합니다.
+1. [Gearwa AI](https://ai.gearwa.com/)를 설치합니다.
 2. 그림을 고르고 Z-Image-Turbo를 선택합니다.
 3. 만들 그림을 한국어로 적고 만들기를 누릅니다. 걸릴 시간이 먼저 나옵니다.
 

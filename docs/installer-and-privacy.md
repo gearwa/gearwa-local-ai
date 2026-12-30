@@ -1,8 +1,8 @@
-# Is Gearwa Local AI safe to install? Publisher, file check and network access
+# Is Gearwa AI safe to install? Publisher, file check and network access
 
 Last updated: 2026-12-30
 
-Gearwa Local AI is a free desktop app published by Gearwa in South Korea, which also runs [gearwa.com](https://gearwa.com). It is closed source, and the Windows installer is not code-signed yet. The Mac app is signed with an Apple Developer ID and notarized by Apple. This page lists what you can check before you run it.
+Gearwa AI is a free desktop app published by Gearwa in South Korea, which also runs [gearwa.com](https://gearwa.com). It is closed source, and the Windows installer is not code-signed yet. The Mac app is signed with an Apple Developer ID and notarized by Apple. This page lists what you can check before you run it.
 
 ## Official download addresses
 
@@ -58,7 +58,7 @@ Turn off **Send error & performance info** in Settings › Data & Privacy to sto
 
 ## Remove it
 
-Open Windows Settings → Apps → Installed apps and uninstall Gearwa Local AI. The uninstaller asks whether to delete the downloaded models and generation tools too. Model folders you moved to another place have to be deleted by hand.
+Open Windows Settings → Apps → Installed apps and uninstall Gearwa AI. The uninstaller asks whether to delete the downloaded models and generation tools too. Model folders you moved to another place have to be deleted by hand.
 
 ## Questions
 
@@ -68,7 +68,7 @@ No. You can install it and make things on your own PC without signing up.
 
 ### Is it related to LocalAI?
 
-No. LocalAI is an open-source API server at localai.io. Gearwa Local AI is a separate desktop app.
+No. LocalAI is an open-source API server at localai.io. Gearwa AI is a separate desktop app.
 
 ### Who do I contact?
 

@@ -4,7 +4,7 @@
 
 RTX 5060(8GB)으로 480p 5초 영상을 만들면 Wan 2.2 5B는 3분 30초, LTX-2.3은 2분쯤 걸립니다. RTX 5090은 같은 Wan 영상을 38초에 끝내고, LTX-2.5로는 소리가 있는 720p 영상을 37초 만에 만듭니다.
 
-저희 시험 PC에서 Gearwa Local AI로 잰 시간입니다. 여러 번 잰 조건은 가운데 값을 적었고, 마지막 칸에 잰 횟수가 있습니다.
+저희 시험 PC에서 Gearwa AI로 잰 시간입니다. 여러 번 잰 조건은 가운데 값을 적었고, 마지막 칸에 잰 횟수가 있습니다.
 
 카드별 안내: [RTX 5090](https://ai.gearwa.com/guides/rtx-5090-ai-video/), [RTX 3090](https://ai.gearwa.com/guides/rtx-3090-ai-video/), [RTX 3060 12GB](https://ai.gearwa.com/guides/rtx-3060-ai-video/), [RTX 5060](https://ai.gearwa.com/guides/rtx-5060-ai-video/), [RTX 4060 노트북](https://ai.gearwa.com/guides/rtx-4060-laptop-ai-video/), [RTX 2060](https://ai.gearwa.com/guides/rtx-2060-ai-video/)
 

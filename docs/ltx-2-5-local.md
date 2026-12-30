@@ -13,7 +13,7 @@ An RTX 5090 makes a five-second 720p clip with sound in 37 s using LTX-2.5. An R
 | 1280×704, 5 seconds | 45 s | 37 s |
 | 1280×704, 10 seconds | 1 min 31 s | 59 s |
 
-These are median times from 69 runs with Gearwa Local AI between December 14 and 24, 2026: 27 on an RTX 3090 and 42 on an RTX 5090. All 69 finished. The model download is not included.
+These are median times from 69 runs with Gearwa AI between December 14 and 24, 2026: 27 on an RTX 3090 and 42 on an RTX 5090. All 69 finished. The model download is not included.
 
 ## What your PC needs
 
@@ -34,11 +34,11 @@ LTX-2.5 uses the [LTX-2.x Community License](https://github.com/Lightricks/LTX-2
 
 ## Three ways to run it
 
-- **[Gearwa Local AI](https://ai.gearwa.com/en/)**, which we make: a free app for Windows and Mac. Choose LTX-2.5, type a prompt and press Generate. The app downloads the model and shows an estimated time for your PC. Claude Code and Codex can run it too. The app is closed source.
+- **[Gearwa AI](https://ai.gearwa.com/en/)**, which we make: a free app for Windows and Mac. Choose LTX-2.5, type a prompt and press Generate. The app downloads the model and shows an estimated time for your PC. Claude Code and Codex can run it too. The app is closed source.
 - **[LTX Desktop](https://github.com/Lightricks/LTX-Desktop)**, from the makers of the model: open source, with a timeline editor. It asks you to sign in to Hugging Face for the model files.
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)**: open source node graphs, with LTX-2.5 templates since version 0.32.0.
 
-Pick LTX Desktop to edit on a timeline, and ComfyUI to change the pipeline itself. Gearwa Local AI suits you if you want to switch between LTX-2.5, Wan 2.2, image and music models in one app.
+Pick LTX Desktop to edit on a timeline, and ComfyUI to change the pipeline itself. Gearwa AI suits you if you want to switch between LTX-2.5, Wan 2.2, image and music models in one app.
 
 ## Questions
 
@@ -52,4 +52,4 @@ The app lets you try it on 16GB with 32GB of RAM, but we have no measured time t
 
 ### How do I start?
 
-Install [Gearwa Local AI](https://ai.gearwa.com/en/), choose LTX-2.5 and make one 480p clip first. Times for other models are in the [speed table](speed-by-graphics-card.md).
+Install [Gearwa AI](https://ai.gearwa.com/en/), choose LTX-2.5 and make one 480p clip first. Times for other models are in the [speed table](speed-by-graphics-card.md).

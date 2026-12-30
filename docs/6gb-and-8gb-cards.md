@@ -25,7 +25,7 @@ All of these are five-second clips at about 480p. More cards are in the [speed t
 
 1. Check your VRAM. On Windows, open Task Manager with Ctrl + Shift + Esc, then Performance → GPU, and read "Dedicated GPU memory".
 2. Update the NVIDIA driver to 580 or newer.
-3. Install [Gearwa Local AI](https://ai.gearwa.com/en/). It marks the models your card can run.
+3. Install [Gearwa AI](https://ai.gearwa.com/en/). It marks the models your card can run.
 4. With 8GB and 16GB of RAM, choose Wan 2.2 5B. With 32GB of RAM, try LTX-2.3 for sound.
 5. Make a short 480p clip first. Upscale only the takes you want to keep.
 
@@ -41,7 +41,7 @@ No. The job stops or slows down. Lower the resolution or shorten the clip and tr
 
 ### Can I use FramePack or FreeVideo on an RTX 2060?
 
-Their README files ask for an RTX 30 card or newer; FramePack says the GTX 10 and RTX 20 series are not tested. Our RTX 2060 times above come from Gearwa Local AI.
+Their README files ask for an RTX 30 card or newer; FramePack says the GTX 10 and RTX 20 series are not tested. Our RTX 2060 times above come from Gearwa AI.
 
 ### Do AMD cards work?
 

@@ -28,12 +28,12 @@
 
 | 프로그램 | 영상 모델 |
 | --- | --- |
-| [Gearwa Local AI](https://ai.gearwa.com/) | Wan 2.2, Wan 2.1, LTX-2.5, LTX-2.3, MiniMax H3 등에서 고름 |
+| [Gearwa AI](https://ai.gearwa.com/) | Wan 2.2, Wan 2.1, LTX-2.5, LTX-2.3, MiniMax H3 등에서 고름 |
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | 거의 모든 모델에서 고름 |
 | [FreeVideo](https://github.com/FlashML-org/FreeVideo) | MiniMax H3 |
 | [FramePack](https://github.com/lllyasviel/FramePack) | HunyuanVideo를 바탕으로 한 모델 |
 
-Gearwa Local AI(기어와 로컬 AI)는 저희가 만든 무료 앱입니다. 한국에서 MiniMax H3로 만들 때는 허가를 받았는지 먼저 묻습니다.
+Gearwa AI(기어와 AI)는 저희가 만든 무료 앱입니다. 한국에서 MiniMax H3로 만들 때는 허가를 받았는지 먼저 묻습니다.
 
 ## 카드별로 고르면
 

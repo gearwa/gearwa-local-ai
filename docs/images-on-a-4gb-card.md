@@ -4,7 +4,7 @@ Last updated: 2026-12-30
 
 Yes, a 4GB card can make current-generation AI images. On a GTX 1650 4GB with 16GB of RAM, Z-Image-Turbo made a 1344×768 image in 1 min 51 s the first time and 1 min 40 s after that. It used 3.4GB of VRAM at its peak.
 
-We ran it on our own PC with Gearwa Local AI, a free app we make for Windows and Mac.
+We ran it on our own PC with Gearwa AI, a free app we make for Windows and Mac.
 
 ## Z-Image-Turbo by graphics card
 
@@ -27,7 +27,7 @@ FLUX.2 klein 4B has a version that runs on the processor. A 768×768 image took 
 
 | App | What it asks for | Price |
 | --- | --- | --- |
-| [Gearwa Local AI](https://ai.gearwa.com/en/) | NVIDIA 4GB for Z-Image-Turbo and FLUX.2 klein 4B, 16GB RAM. Images also run on a processor | Free, closed source |
+| [Gearwa AI](https://ai.gearwa.com/en/) | NVIDIA 4GB for Z-Image-Turbo and FLUX.2 klein 4B, 16GB RAM. Images also run on a processor | Free, closed source |
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | From 4GB of VRAM and 8GB of RAM, according to its README. You work with node graphs | Free, open source |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | 4GB for SD 1.5, 8GB for Z-Image and SDXL | Free, open source |
 | [Fooocus](https://github.com/lllyasviel/Fooocus) | 4GB on RTX 20, 30 and 40 cards, 8GB on GTX 10 cards. Bug fixes only, SDXL models only | Free, open source |
@@ -46,7 +46,7 @@ Apache 2.0 allows commercial use.
 
 ## Make the first image
 
-1. Install [Gearwa Local AI](https://ai.gearwa.com/en/).
+1. Install [Gearwa AI](https://ai.gearwa.com/en/).
 2. Choose Image, then Z-Image-Turbo.
 3. Describe the picture and press Generate. The app shows an estimated time first.
 

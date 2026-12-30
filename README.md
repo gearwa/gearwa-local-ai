@@ -1,10 +1,10 @@
-# Gearwa Local AI
+# Gearwa AI
 
 A free desktop app for Windows and Mac that makes AI video, images, music and voice on your own graphics card. No subscription and no charge per video. It also works from Claude Code, Codex and other MCP clients.
 
 **[Download for Windows or Mac](https://ai.gearwa.com/en/)** · [한국어](README.ko.md)
 
-![A red panda eating an apple, a frame from a video made with Gearwa Local AI](docs/red-panda-apple.jpg)
+![A red panda eating an apple, a frame from a video made with Gearwa AI](docs/red-panda-apple.jpg)
 
 This repository holds the setup guides and measurements. The app itself is free and closed source.
 

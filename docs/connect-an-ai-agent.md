@@ -2,13 +2,13 @@
 
 Last updated: 2026-12-30
 
-Gearwa Local AI includes an MCP server. Once it is connected, you can ask Claude Code or Codex for "a 20-second café ad" and the agent plans the shots, makes them on your graphics card, looks at the results and fixes the weak ones.
+Gearwa AI includes an MCP server. Once it is connected, you can ask Claude Code or Codex for "a 20-second café ad" and the agent plans the shots, makes them on your graphics card, looks at the results and fixes the weak ones.
 
 The app and the connection are free. Your agent's own plan still applies.
 
 ## Connect it
 
-1. Install [Gearwa Local AI](https://ai.gearwa.com/en/) and open it once.
+1. Install [Gearwa AI](https://ai.gearwa.com/en/) and open it once.
 2. Go to **Settings → Connect an AI agent**.
 3. Press **Connect** next to your agent. The app writes the MCP settings for you.
 4. Restart the agent if it was already open.
@@ -36,7 +36,7 @@ The server is named `gearwa-localai`. It runs on your PC over standard input and
 
 ### Does this work in Claude or ChatGPT on the web?
 
-Not yet. The connection is for apps running on the same PC as Gearwa Local AI.
+Not yet. The connection is for apps running on the same PC as Gearwa AI.
 
 ### Do I need an API key?
 

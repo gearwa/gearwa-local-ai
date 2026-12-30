@@ -4,7 +4,7 @@ Last updated: 2026-12-30
 
 An RTX 5060 with 8GB makes a five-second 480p clip in 3.5 minutes with Wan 2.2 5B, and in just under two minutes with LTX-2.3. An RTX 5090 needs 38 seconds for the same Wan clip, and 37 s for a 720p clip with sound using LTX-2.5.
 
-We timed these on our own test PCs with Gearwa Local AI. Each figure is the median of the runs we made, and the last column says how many. Most rows are one to five runs, so treat them as a guide to what to expect.
+We timed these on our own test PCs with Gearwa AI. Each figure is the median of the runs we made, and the last column says how many. Most rows are one to five runs, so treat them as a guide to what to expect.
 
 ## Five-second video
 
@@ -76,7 +76,7 @@ Median of 69 runs, 27 on the RTX 3090 and 42 on the RTX 5090. Requirements and l
 
 ## Using these numbers
 
-You may quote this table with a link to this page. Test setup: Gearwa Local AI on Windows PCs for the NVIDIA cards, and macOS with 16GB of memory for the Apple M4.
+You may quote this table with a link to this page. Test setup: Gearwa AI on Windows PCs for the NVIDIA cards, and macOS with 16GB of memory for the Apple M4.
 
 ## Questions
 

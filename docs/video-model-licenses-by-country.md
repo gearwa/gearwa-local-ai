@@ -28,12 +28,12 @@ These limits cover personal use too, because they apply to the license as a whol
 
 | App | Video models |
 | --- | --- |
-| [Gearwa Local AI](https://ai.gearwa.com/en/) | Wan 2.2, Wan 2.1, LTX-2.5, LTX-2.3, MiniMax H3 and others. You choose |
+| [Gearwa AI](https://ai.gearwa.com/en/) | Wan 2.2, Wan 2.1, LTX-2.5, LTX-2.3, MiniMax H3 and others. You choose |
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | Nearly all of them. You choose |
 | [FreeVideo](https://github.com/FlashML-org/FreeVideo) | MiniMax H3 |
 | [FramePack](https://github.com/lllyasviel/FramePack) | A model built on HunyuanVideo |
 
-We make Gearwa Local AI, a free app for Windows and Mac. It asks for the MiniMax permit before H3 starts in a country that needs one.
+We make Gearwa AI, a free app for Windows and Mac. It asks for the MiniMax permit before H3 starts in a country that needs one.
 
 ## What to choose
 

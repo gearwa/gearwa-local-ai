@@ -4,7 +4,7 @@ Last updated: 2026-12-30
 
 You can write lyrics and get a finished song on an ordinary PC. The fast version of ACE-Step 1.5 Turbo is a 3.4GB download and made a 30-second track in 21 seconds on a GTX 1650 4GB. A PC with only built-in Intel graphics needed 2 min 11 s.
 
-We measured these on our own PCs with Gearwa Local AI, a free app we make for Windows and Mac.
+We measured these on our own PCs with Gearwa AI, a free app we make for Windows and Mac.
 
 ## Time for a 30-second track
 
@@ -33,17 +33,17 @@ We gave both the same Korean lyrics for a one-minute song and transcribed the re
 
 | | Price | Commercial use | Works offline |
 | --- | --- | --- | --- |
-| [Gearwa Local AI](https://ai.gearwa.com/en/) | Free, no song limit | Allowed by the ACE-Step license | Yes, after the download |
+| [Gearwa AI](https://ai.gearwa.com/en/) | Free, no song limit | Allowed by the ACE-Step license | Yes, after the download |
 | [ACE-Step 1.5 official package](https://github.com/ace-step/ACE-Step-1.5) | Free, open source | Allowed by the MIT license | Yes, after the download |
 | [Suno](https://suno.com/pricing) | Free with 50 credits a day, or $10 a month for Pro | Paid plans only | No |
 
-Suno is the easier choice if you want polished vocals right away and don't mind a monthly plan. The official ACE-Step package has more controls, such as covers and repainting, and opens in a browser. Gearwa Local AI has one installer and also makes video, images and voice.
+Suno is the easier choice if you want polished vocals right away and don't mind a monthly plan. The official ACE-Step package has more controls, such as covers and repainting, and opens in a browser. Gearwa AI has one installer and also makes video, images and voice.
 
 Prices and features were read on December 30, 2026.
 
 ## Make the first song
 
-1. Install [Gearwa Local AI](https://ai.gearwa.com/en/).
+1. Install [Gearwa AI](https://ai.gearwa.com/en/).
 2. Choose Music, then ACE-Step 1.5 Turbo (fast).
 3. Describe the style, for example "slow acoustic ballad, warm female voice, piano".
 4. Add lyrics, or leave them empty for an instrumental. Press Generate.
