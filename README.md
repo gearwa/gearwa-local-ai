@@ -32,6 +32,17 @@ Five-second clips, measured on our own PCs:
 
 [All cards and models](docs/speed-by-graphics-card.md)
 
+## Images and music on older PCs
+
+| What | PC | Time |
+| --- | --- | --- |
+| 1344×768 image, Z-Image-Turbo | GTX 1650 4GB | 1 min 40 s |
+| 768×768 image, FLUX.2 klein 4B | No graphics card, Core i5-13500 | 6 min 36 s |
+| 30-second track, ACE-Step 1.5 Turbo (fast) | GTX 1650 4GB | 21 s |
+| 30-second track, ACE-Step 1.5 Turbo (fast) | Built-in Intel UHD 630 | 2 min 11 s |
+
+More in [images on a 4GB card](docs/images-on-a-4gb-card.md) and [local AI songs](docs/local-ai-songs.md).
+
 ## Use it from an AI agent
 
 The app includes an MCP server named `gearwa-localai`.
@@ -49,6 +60,10 @@ It sets up Claude Code, the Claude desktop app, Codex, VS Code (Copilot), Cline,
 - [Speed by graphics card](docs/speed-by-graphics-card.md)
 - [AI video on 6GB and 8GB cards](docs/6gb-and-8gb-cards.md)
 - [Free local AI video apps compared](docs/compare-free-apps.md)
+- [AI video model licenses by country](docs/video-model-licenses-by-country.md): US, UK, EU and South Korea
+- [AI images on a 4GB card or no card](docs/images-on-a-4gb-card.md)
+- [Local AI song generator](docs/local-ai-songs.md)
+- [Installer, file check and privacy](docs/installer-and-privacy.md)
 
 ## Models and licenses
 
@@ -58,12 +73,13 @@ It sets up Claude Code, the Claude desktop app, Codex, VS Code (Copilot), Cline,
 | LTX-2.3 | Video with sound | LTX-2 Community | Free under $10 million annual revenue |
 | MiniMax H3 | Video with sound and dialogue | MiniMax H3 Community | See the note below |
 | Z-Image-Turbo, FLUX.2 klein 4B, Qwen-Image | Images | Apache 2.0 | Yes |
+| ACE-Step 1.5 | Songs and music | MIT | Yes |
 
 The MiniMax H3 license does not cover the US, UK, EU or Korea. Anyone there needs permission from MiniMax before using it, for personal or commercial work.
 
 ## Good to know
 
-- The Windows installer is not code-signed yet, so Windows may show a SmartScreen window. [How to check the file](docs/install-with-an-ai-agent.md#3-install)
+- The Mac app is notarized by Apple. The Windows installer is not code-signed yet, so Windows may show a SmartScreen window. [How to check the file](docs/install-with-an-ai-agent.md#3-install)
 - This is a different product from [LocalAI](https://localai.io), the open-source API server.
 - Closed models such as Veo and Kling do not run locally.
 

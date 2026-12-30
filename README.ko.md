@@ -22,8 +22,18 @@
 2. **설정 → AI 에이전트 연결**에서 쓰는 에이전트 옆의 **연결**을 누릅니다.
 3. 에이전트를 다시 켜고 "사과 먹는 레서판다 영상 5초짜리 만들어 줘"라고 부탁합니다.
 
+## 안내
+
+- [내 컴퓨터에서 무료로 쓰는 AI 영상 프로그램 비교 (2026)](docs/ko/free-ai-video-program.md)
+- [그래픽카드별 AI 영상 생성 속도, 실제 PC에서 잰 값](docs/ko/ai-video-gpu-speed.md)
+- [한국에서 써도 되는 무료 AI 영상 모델: 라이선스 비교](docs/ko/ai-video-model-license.md)
+- [그래픽 메모리 4GB로 무료 AI 그림 만들기: GTX 1650 실측](docs/ko/4gb-ai-image.md)
+- [구독 없이 내 PC에서 무료로 AI 노래 만들기](docs/ko/free-ai-song.md)
+- [RTX 2060 6GB로 AI 영상 만들기: 되는 모델과 걸리는 시간](docs/ko/rtx-2060-ai-video.md)
+- [Gearwa Local AI 설치해도 안전한가요? 설치 파일 확인과 밖으로 나가는 정보](docs/ko/installer-and-privacy.md)
+
 ## 모델 라이선스
 
-Wan 2.2·2.1은 Apache 2.0이라 상업용으로 쓸 수 있습니다. LTX-2.3은 연 매출 1,000만 달러 미만이면 무료입니다. MiniMax H3의 라이선스는 한국·미국·영국·EU를 제외합니다. 한국에서는 개인 용도로 쓸 때도 MiniMax의 허가가 필요합니다.
+Wan 2.2·2.1은 Apache 2.0이라 상업용으로 쓸 수 있습니다. 노래를 만드는 ACE-Step 1.5도 MIT라 상업용으로 됩니다. LTX-2.3은 연 매출 1,000만 달러 미만이면 무료입니다. MiniMax H3의 라이선스는 한국·미국·영국·EU를 제외합니다. 한국에서는 개인 용도로 쓸 때도 MiniMax의 허가가 필요합니다.
 
 문의: support@gearwa.com

@@ -33,11 +33,15 @@ All of these are five-second clips at about 480p. More cards are in the [speed t
 
 ### Can 4GB work?
 
-For images, yes. A GTX 1650 4GB made a 1344×768 image with Z-Image-Turbo in just under two minutes. We don't recommend 4GB for video.
+For images, yes. A GTX 1650 4GB made a 1344×768 image with Z-Image-Turbo in just under two minutes. We don't recommend 4GB for video. See [AI images on a 4GB card](images-on-a-4gb-card.md).
 
 ### Will running out of VRAM damage the card?
 
 No. The job stops or slows down. Lower the resolution or shorten the clip and try again.
+
+### Can I use FramePack or FreeVideo on an RTX 2060?
+
+Their README files ask for an RTX 30 card or newer; FramePack says the GTX 10 and RTX 20 series are not tested. Our RTX 2060 times above come from Gearwa Local AI.
 
 ### Do AMD cards work?
 
